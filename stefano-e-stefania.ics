@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stefano e Stefania//Matrimonio//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110@stefano-stefania-10-gennaio.njalu90.chatgpt.site
+DTSTAMP:20261126T161100Z
+DTSTART:20270110T100000Z
+SUMMARY:Matrimonio di Stefano e Stefania
+LOCATION:Complesso Vignola Mattei\, Via Valle delle Camene\, Roma
+DESCRIPTION:Cerimonia alle 11.00. A seguire ricevimento a Villa Marta\,
+  Via Tommaso Traetta 141\, Infernetto\, Roma.
+END:VEVENT
+END:VCALENDAR
