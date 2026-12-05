@@ -279,7 +279,10 @@ blockquote { margin: 0; }
   text-transform: none;
   text-wrap: balance;
 }
-.story-hero .portrait { max-width: 20rem; }
+.story-hero .story-photo { width: min(94%, 28rem); }
+.story-photo .portrait-frame { aspect-ratio: 1536 / 862; }
+.story-photo .portrait-frame::before,
+.story-photo img { border-radius: .35rem; }
 .story-lede {
   max-width: 25rem;
   margin-inline: auto;
@@ -287,7 +290,7 @@ blockquote { margin: 0; }
   text-wrap: pretty;
 }
 .story-body { max-width: 42rem; }
-.story-body section + section { margin-top: clamp(2.3rem, 4vw, 3.4rem); }
+.story-body > * + section { margin-top: clamp(2.3rem, 4vw, 3.4rem); }
 .story-body h2, .story-finale h2 { font-size: clamp(2.4rem, 5.2vw, 3.55rem); }
 .story-body p, .story-finale p:not(.script) {
   margin-top: .85rem;
@@ -302,7 +305,7 @@ blockquote { margin: 0; }
 }
 .story-finale .wrap { max-width: 41rem; }
 .story-finale .divider { margin-top: 0; }
-.story-postscript { margin: 1.5rem 0; font-size: clamp(1.75rem, 3.8vw, 2.6rem); }
+.story-finale .button { margin-top: 1.5rem; }
 @media (max-width: 680px) {
   .nav-links { gap: clamp(.65rem, 3vw, 1.5rem); }
   .nav-links a { font-size: 1.02rem; text-align: center; }
