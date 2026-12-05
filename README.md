@@ -15,6 +15,4 @@ Guida ufficiale: https://docs.github.com/en/pages/getting-started-with-github-pa
 
 ## Conferme di presenza
 
-Il modulo compone un’email sul dispositivo dell’invitato. Dopo aver preparato il testo, l’invitato apre la propria app di posta e invia la conferma. Può anche copiare il testo e rispondere all’invito ricevuto. GitHub Pages non raccoglie le risposte e l’invio automatico della versione Sites richiede un backend separato.
-
-Per precompilare il destinatario, modifica `data-rsvp-email=""` in `index.html`, per esempio con `data-rsvp-email="rsvp@example.com"`. Lasciandolo vuoto, l’invitato inserisce l’indirizzo di chi gli ha mandato l’invito. Un indirizzo configurato qui sarà visibile nel sorgente pubblico.
+Il modulo apre la chat WhatsApp dello sposo con il messaggio già compilato. Per completare la conferma, l’invitato preme **Invia** su WhatsApp.

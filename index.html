@@ -103,7 +103,7 @@
         <h2 id="titolo-rsvp">Conferma la tua presenza</h2>
         <p>Per noi sarà un piacere avervi accanto in questo giorno speciale.</p>
         <p class="overline rsvp-date">Entro il <time datetime="2026-12-27">27 dicembre 2026</time></p>
-        <form class="rsvp-form" data-rsvp-email="" aria-label="Modulo di conferma della presenza">
+        <form class="rsvp-form" method="post" aria-label="Modulo di conferma della presenza">
           <fieldset class="rsvp-data" aria-label="Dati della conferma">
             <div class="rsvp-fields">
               <div>
@@ -125,14 +125,8 @@
               <textarea id="rsvp-notes" name="notes" rows="3" maxlength="1000"></textarea>
             </div>
           </fieldset>
-          <p class="rsvp-hint">Il modulo prepara il testo della conferma. Potrai inviarlo dalla tua app di posta.</p>
-          <button class="button button-filled" type="submit" disabled>Prepara la conferma</button>
-          <div id="rsvp-draft" hidden>
-            <label for="rsvp-message">Testo della conferma</label>
-            <textarea id="rsvp-message" rows="6" readonly></textarea>
-            <p id="rsvp-email-hint" class="rsvp-hint"></p>
-            <a id="rsvp-email-link" class="button" aria-describedby="rsvp-email-hint">Apri l’app di posta</a>
-          </div>
+          <p class="rsvp-hint" id="rsvp-whatsapp-hint">Si aprirà la chat WhatsApp di Stefano con i dati inseriti. Premi «Invia» in WhatsApp per confermare.</p>
+          <button class="button button-filled" type="submit" aria-describedby="rsvp-whatsapp-hint" disabled>Conferma su WhatsApp</button>
           <noscript><p class="rsvp-hint">Per usare il modulo, attiva JavaScript. Puoi anche rispondere direttamente a chi ti ha inviato l’invito.</p></noscript>
         </form>
         <p class="calendar-intro">Salva il nostro matrimonio nel tuo calendario per avere a portata di mano la data, gli orari e i luoghi.</p>
