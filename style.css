@@ -279,10 +279,8 @@ blockquote { margin: 0; }
   text-transform: none;
   text-wrap: balance;
 }
-.story-hero .story-photo { width: min(94%, 28rem); }
-.story-photo .portrait-frame { aspect-ratio: 1536 / 862; }
-.story-photo .portrait-frame::before,
-.story-photo img { border-radius: .35rem; }
+.story-hero .story-photo { max-width: 20rem; }
+.story-photo img { object-position: 60% center; }
 .story-lede {
   max-width: 25rem;
   margin-inline: auto;
